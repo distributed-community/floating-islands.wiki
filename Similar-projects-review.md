@@ -27,3 +27,5 @@ JMOB - VERY interesting usa army project. need to find more information in one p
 https://books.google.dk/books?id=ALmNS29bgEUC&pg=PA168&lpg=PA168&dq=http://mob.nfesc.navy.mil/&source=bl&ots=9q_qCXST0H&sig=Zs5yYIU8ZhKGMlp1skn4LRoM2PQ&hl=en&sa=X&redir_esc=y#v=onepage&q&f=false - electronic book
 
 http://www.hann-ocean.com - chinease company, which make modular floating pontons
+
+https://www.dualdocker.com/ - company with slex floating structures connectors
