@@ -19,3 +19,7 @@ http://www.pacificfloat.com/ - real company which make real floating platforms
 https://aquaticurbanism.com/ - just news and design concepts
 
 http://www.seaflex.net - interesting devices for platforms
+
+http://www.urbanrigger.com - real company which make cheap floating houses with iso-containers
+
+JMOB - VERY interesting usa army project. need to find more information in one place
