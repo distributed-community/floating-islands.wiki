@@ -31,3 +31,5 @@ http://www.hann-ocean.com - chinease company, which make modular floating ponton
 https://www.dualdocker.com/ - company with slex floating structures connectors
 
 http://www.mpsbv.com - floating pontons. 
+
+http://www.marin.nl/ and https://www.youtube.com/channel/UC2AOJd1VpqlqlGG_nx6A7AQ - netherlands institute which make models of modular floating  islands
