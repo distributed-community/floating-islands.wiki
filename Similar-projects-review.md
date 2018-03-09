@@ -22,7 +22,7 @@ http://www.seaflex.net - interesting devices for platforms
 
 http://www.urbanrigger.com - real company which make cheap floating houses with iso-containers
 
-JMOB - VERY interesting usa army project. need to find more information in one place
+https://web.archive.org/web/20040506010859/http://mob.nfesc.navy.mil/ - VERY interesting usa army project.
 
 https://books.google.dk/books?id=ALmNS29bgEUC&pg=PA168&lpg=PA168&dq=http://mob.nfesc.navy.mil/&source=bl&ots=9q_qCXST0H&sig=Zs5yYIU8ZhKGMlp1skn4LRoM2PQ&hl=en&sa=X&redir_esc=y#v=onepage&q&f=false - electronic book
 
