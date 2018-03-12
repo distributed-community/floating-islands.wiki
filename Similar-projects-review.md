@@ -1,5 +1,7 @@
 https://www.seasteading.org/
 
+https://cordis.europa.eu/project/rcn/212413_en.html - the most similar project
+
 https://www.thevenusproject.com/
 
 http://project-entropy.com/
