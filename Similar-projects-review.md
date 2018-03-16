@@ -35,3 +35,5 @@ https://www.dualdocker.com/ - company with slex floating structures connectors
 http://www.mpsbv.com - floating pontons. 
 
 http://www.marin.nl/ and https://www.youtube.com/channel/UC2AOJd1VpqlqlGG_nx6A7AQ - netherlands institute which make models of modular floating  islands
+
+http://www.indymo.nl - institute, which makes underwater drones and promises to make them opensource
