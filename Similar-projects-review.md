@@ -1,3 +1,5 @@
+http://www.beirutinternational.com/ - first company which really made sea floating  island for commerce usage
+
 https://www.seasteading.org/
 
 https://cordis.europa.eu/project/rcn/212413_en.html - the most similar project
